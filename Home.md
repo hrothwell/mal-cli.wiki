@@ -1,1 +1,1 @@
-Welcome to the anime-cli wiki!
+Author: @hrothwell
