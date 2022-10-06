@@ -1,5 +1,6 @@
-## This process is mostly outdated!! Folder paths/command inputs have slightly changed. Keeping this as a record. See [build-native-image-windows.bat](https://github.com/hrothwell/anime-cli/blob/main/build-native-image-windows.bat) for my current build process (minus vs code script part)
 ## Building a native image using GraalVM 
+This process is mostly outdated!! Folder paths/command inputs have slightly changed. Keeping this as a record. See [build-native-image-windows.bat](https://github.com/hrothwell/anime-cli/blob/main/build-native-image-windows.bat) for my current build process (minus vs code script part)
+
 - **Pre req:**
   - Follow install directions for [GraalVM](https://www.graalvm.org/22.2/docs/getting-started/#install-graalvm)
     - I developed this on Windows, which has extra [pre-reqs](https://www.graalvm.org/22.2/docs/getting-started/windows/#prerequisites-for-using-native-image-on-windows)
