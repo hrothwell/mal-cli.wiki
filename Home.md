@@ -1,1 +1,1 @@
-Author: @hrothwell
+Welcome! See sidebar for pages
