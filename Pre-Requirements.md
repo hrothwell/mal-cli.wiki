@@ -6,12 +6,13 @@ This application requires that the user create and register their own API key wi
 2. Select "Create ID" 
 3. Fill out the form similarly to below
 
-![image](https://user-images.githubusercontent.com/46227616/194211439-89b6f9a0-b791-4ab3-b9da-eaa50634fa20.png)
+![image](https://user-images.githubusercontent.com/46227616/220250160-dff77dbb-41dd-44da-afee-596f8c7f2818.png)
 
-- the most important part is to specify the app redirect URL as `http://localhost:8080/anime`, as this is the redirect url the CLI sends to MAL and it must match for certain requests to be valid
+
+- the most important part is to specify the app redirect URL as `http://localhost:8080/mal`, as this is the redirect url the CLI sends to MAL and it must match for certain requests to be valid
 
 ### Create `mal-secret.json`
-After you create this application, you are given a client id. Place this client id and your username in `$HOME/anime-cli/mal-secret.json`. An example file:
+After you create this application, you are given a client id. Place this client id and your username in `$HOME/mal-cli/mal-secret.json`. An example file:
 ```json
 {
   "user_name": "<Your user name>",
@@ -19,7 +20,7 @@ After you create this application, you are given a client id. Place this client 
 }
 ```
 
-After this, you can start using the CLI. Some commands will not work unless you run `anime login`, after following the login process your `mal-secret.json` should end up looking similarly to:
+After this, you can start using the CLI. Some commands will not work unless you run `mal login`, after following the login process your `mal-secret.json` should end up looking similarly to:
 ```json
 {
   "user_name": "<Your user name>",
